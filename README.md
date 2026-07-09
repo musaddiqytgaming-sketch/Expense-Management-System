@@ -23,3 +23,12 @@ A full-stack MERN application for tracking income, expenses, budgets, and financ
 
 ## Installation
 npm install
+
+## Screenshots
+<img width="1763" height="3512" alt="image" src="https://github.com/user-attachments/assets/42217f63-8c96-49e4-bfd8-137cbd61c3d0" />
+
+## Live Demo
+Coming Soon
+
+## Author
+Musaddiq
