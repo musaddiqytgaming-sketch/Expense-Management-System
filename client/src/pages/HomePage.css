@@ -1,0 +1,173 @@
+body {
+    background: #f6f8fb;
+    font-family: "Inter", sans-serif;
+}
+
+/* ================= CARD (PREMIUM LOOK) ================= */
+.card {
+    border-radius: 16px;
+    border: none;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    transition: all 0.25s ease;
+    padding: 16px;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.card h5 {
+    color: #6b7280;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.card h3 {
+    margin-top: 10px;
+    font-weight: 700;
+    font-size: 22px;
+    color: #111827;
+}
+
+/* ================= TABLE ================= */
+.ant-table {
+    font-size: 14px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.ant-table-thead > tr > th {
+    background: #f3f4f6 !important;
+    font-weight: 600;
+    color: #374151;
+}
+
+.ant-table-tbody > tr:hover > td {
+    background: #f9fafb !important;
+}
+
+/* ================= MOBILE TABLE ================= */
+@media (max-width: 768px) {
+    .ant-table {
+        font-size: 12px;
+    }
+
+    .ant-table-cell {
+        padding: 8px !important;
+    }
+}
+
+/* ================= TRANSACTION CARD (MOBILE) ================= */
+.transaction-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    border: 1px solid #f1f5f9;
+    transition: all 0.2s ease;
+}
+
+.transaction-card:hover {
+    transform: scale(1.02);
+}
+
+.transaction-card strong {
+    font-size: 15px;
+    color: #111827;
+}
+
+.transaction-card small {
+    color: #6b7280;
+}
+
+/* ================= GLOBAL SPACING IMPROVEMENT ================= */
+.row {
+    margin-bottom: 16px;
+}
+
+/* ================= BUTTON IMPROVEMENT ================= */
+.btn-primary {
+    border-radius: 10px;
+    padding: 6px 14px;
+    font-weight: 500;
+}
+
+/* ================= MODERN LOOK BACKGROUND ================= */
+.dashboard-content {
+    padding: 20px;
+}
+.zd-container {
+    padding: 20px;
+    background: #f5f7fb;
+}
+
+/* KPI STRIP */
+.zd-kpi {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.zd-card {
+    flex: 1;
+    background: white;
+    padding: 14px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+/* GRID */
+.zd-grid {
+    display: flex;
+    gap: 16px;
+}
+
+/* LEFT RIGHT */
+.zd-left {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.zd-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* BOX */
+.zd-box {
+    background: white;
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+/* GOAL */
+.zd-goal {
+    border-left: 3px solid #4f46e5;
+    padding-left: 10px;
+    margin-top: 8px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .zd-grid {
+        flex-direction: column;
+    }
+
+    .zd-kpi {
+        flex-direction: column;
+    }
+}
+
+/* FULL WIDTH */
+.full {
+    margin-top: 16px;
+}
