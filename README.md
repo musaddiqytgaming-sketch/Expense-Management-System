@@ -26,6 +26,8 @@ npm install
 
 ## Screenshots
 <img width="1763" height="3934" alt="image" src="https://github.com/user-attachments/assets/ba5b286b-6937-4ad8-8cc2-e7aa4d6a705a" />
+<img width="1763" height="3934" alt="image" src="https://github.com/user-attachments/assets/16aaa290-a59b-4bb3-89ca-9fc00f31c301" />
+
 
 ## Live Demo
 Coming Soon
