@@ -19,7 +19,12 @@ A full-stack MERN application for tracking income, expenses, budgets, and financ
 - Chart.js
 
 ## Live Demo
-(Add after deployment)
+Frontend:
+https://expense-management-system-sage.vercel.app/
+
+Backend:
+https://expense-management-system-8fzz.onrender.com
+
 
 ## Installation
 npm install
