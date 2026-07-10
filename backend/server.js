@@ -4,6 +4,9 @@ const morgan = require('morgan');
 const dotenv = require('dotenv');
 const colors = require('colors');
 const connectDb = require('./config/connectDb');
+const dns = require("dns");
+
+dns.setServers(["8.8.8.8"]);
 
 dotenv.config();
 
