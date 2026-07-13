@@ -41,10 +41,5 @@ npm install
 <img width="1763" height="795" alt="image" src="https://github.com/user-attachments/assets/d59bfba4-0337-43d4-a51e-fff72b84678f" />
 
 
-
-
-## Live Demo
-Coming Soon
-
 ## Author
 Musaddiq
